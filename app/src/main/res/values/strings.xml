@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">GiniyatullinaZR_01_01</string>
+    <string name="zagolovok">Конвертер единиц\nинформации</string>
+
+    <string name="button1">Начать</string>
+    <string name="button2">Вычислить</string>
+    <string name="button3">Вернуться на 1 страницу</string>
+
+    <string name="text1">Введите число</string>
+
+    <string name="iz">Из</string>
+    <string name="byt">Байт</string>
+
+    <string name="v">В</string>
+    <string name="cilo">Килобайт</string>
+
+    <string name="result">Результат</string>
+
+    <string name="zagolovok1">О программе</string>
+
+    <string name="text2">Данное приложение создано для быстрого и удобного перевода единиц измерения.\n\nВы можете переводить байты в килобайты.\n\nВерсия приложения: 1.0</string>
+
+</resources>
